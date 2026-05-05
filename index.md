@@ -67,7 +67,13 @@ Shadow Vault makes outbound network requests in two cases only:
 
 No notification content is included in these requests. No analytics or telemetry is sent.
 
-### 2.5 Information we do **not** collect
+### 2.5 Installed app list
+
+Shadow Vault uses Android's `QUERY_ALL_PACKAGES` permission to read the list of apps installed on your device. This is required to render the per-app capture controls in Settings → App Permissions, where you choose which apps Shadow Vault may capture notifications from.
+
+The list is read locally on demand and is **never transmitted, stored remotely, or shared with third parties**. Your enabled-app selections are stored in the app's local SharedPreferences only.
+
+### 2.6 Information we do **not** collect
 
 Shadow Vault does **not**:
 
@@ -91,6 +97,7 @@ Shadow Vault does **not**:
 | **Foreground service** | Keeps the notification listener alive in the background so notifications are not missed. |
 | **Internet** | Used only for ad serving (AdMob), link previews, and Google Fonts. |
 | **Receive boot completed** | Restarts the notification listener after device reboot so capture resumes automatically. |
+| **Query all packages** (`QUERY_ALL_PACKAGES`) | Used to display the list of apps installed on your device in Settings → App Permissions, so you can pick which apps Shadow Vault may capture notifications from. The list is read on-device only and never transmitted. |
 
 ---
 
