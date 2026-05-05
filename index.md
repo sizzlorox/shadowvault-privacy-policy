@@ -18,7 +18,7 @@ We have built Shadow Vault to be **privacy-first**. The app does not require an 
 
 - **App name:** Shadow Vault
 - **Package name:** `com.shadowvault.shadowvault`
-- **Developer:** Sizzlorox
+- **Developer:** sizzlorox
 - **Contact:** sizzlorox@gmail.com
 
 ---

@@ -10,7 +10,7 @@ Edit `index.md`. Push to `main`. GitHub Pages auto-deploys in ~1 minute.
 
 ## Setup (once)
 
-1. Push this repo to GitHub as a **public** repo named `shadowvault-privacy-policy`.
+1. Push this repo to GitHub (`sizzlorox`) as a **public** repo named `shadowvault-privacy-policy`.
 2. Repo → **Settings** → **Pages**.
 3. Source: **Deploy from a branch** → Branch: **main** → Folder: **/ (root)** → Save.
 4. Wait ~1 minute. Live URL appears at top of Pages settings.
@@ -18,4 +18,4 @@ Edit `index.md`. Push to `main`. GitHub Pages auto-deploys in ~1 minute.
 
 ## License
 
-Document content © Sizzlorox. Reuse the structure freely; replace the content.
+Document content © sizzlorox. Reuse the structure freely; replace the content.
