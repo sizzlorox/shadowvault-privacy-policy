@@ -44,18 +44,19 @@ If you enable a PIN or biometric lock:
 - **PIN** is hashed and stored in Android's encrypted Keystore via `flutter_secure_storage`. The plaintext PIN is never stored.
 - **Biometric** authentication is handled entirely by the Android operating system. Shadow Vault never receives or stores your fingerprint or face data.
 
-### 2.3 Advertising identifier
+### 2.3 Advertising
 
-Shadow Vault is free and ad-supported. Ads are served by **Google AdMob**. AdMob may collect:
+Shadow Vault is free and ad-supported. Ads are served by **Google AdMob**.
 
-- Advertising ID (resettable by you in Android Settings → Privacy → Ads)
+**Shadow Vault explicitly removes the `AD_ID` permission**, so AdMob cannot access your Android Advertising Identifier (AAID). As a result, AdMob serves **non-personalized ads** only, based on contextual signals (rather than your interests or cross-app activity).
+
+When ads are served, Google may still receive a limited set of data:
+
 - Approximate (coarse) location derived from IP address
 - Device information (model, OS version, language)
 - App interaction with ads (impressions, clicks)
 
 This data is collected and processed by Google, **not by Shadow Vault**. The app itself does not see, store, or transmit this information. See Google's policy: <https://policies.google.com/privacy>.
-
-You can opt out of personalized ads in Android Settings, and you can reset your advertising ID at any time.
 
 ### 2.4 Network requests
 
@@ -122,8 +123,7 @@ Because all data stays on your device, you have direct, full control:
 
 - **Access** — open the app to see everything stored.
 - **Delete** — wipe individual messages, conversations, or the entire inbox from Settings, or uninstall the app.
-- **Opt out of ads personalization** — Android Settings → Privacy → Ads.
-- **Reset advertising ID** — Android Settings → Privacy → Ads.
+- **Ads** — Shadow Vault already serves non-personalized ads only (the app removes the `AD_ID` permission). You do not need to opt out of ads personalization for this app, but you can confirm or reset your device-wide preferences in Android Settings → Privacy → Ads.
 
 If you are in the EU/EEA, UK, or California, you have additional rights under GDPR / UK GDPR / CCPA (right to access, rectification, erasure, portability, objection). Because we do not hold your data on any server, exercising these rights is done on-device as described above. For any question, email **sunnyh@apogeeforge.com**.
 
