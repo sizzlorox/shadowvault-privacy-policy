@@ -19,7 +19,7 @@ We have built Shadow Vault to be **privacy-first**. The app does not require an 
 - **App name:** Shadow Vault
 - **Package name:** `com.shadowvault.shadowvault`
 - **Developer:** sizzlorox
-- **Contact:** sizzlorox@gmail.com
+- **Contact:** sunnyh@apogeeforge.com
 
 ---
 
@@ -125,7 +125,7 @@ Because all data stays on your device, you have direct, full control:
 - **Opt out of ads personalization** — Android Settings → Privacy → Ads.
 - **Reset advertising ID** — Android Settings → Privacy → Ads.
 
-If you are in the EU/EEA, UK, or California, you have additional rights under GDPR / UK GDPR / CCPA (right to access, rectification, erasure, portability, objection). Because we do not hold your data on any server, exercising these rights is done on-device as described above. For any question, email **sizzlorox@gmail.com**.
+If you are in the EU/EEA, UK, or California, you have additional rights under GDPR / UK GDPR / CCPA (right to access, rectification, erasure, portability, objection). Because we do not hold your data on any server, exercising these rights is done on-device as described above. For any question, email **sunnyh@apogeeforge.com**.
 
 ---
 
@@ -149,4 +149,4 @@ We may update this policy as the app evolves. The "Last updated" date at the top
 
 Questions, concerns, or data requests:
 
-**sizzlorox@gmail.com**
+**sunnyh@apogeeforge.com**
